@@ -15,7 +15,7 @@ I founded **[ReboundOps](https://rebound-ops.org/)**, an open-source career reco
 <img src="https://img.shields.io/badge/Architecture-Governance-334155?style=flat-square" alt="Architecture and governance" />
 </p>
 
-[**🚀 Explore ReboundOps**](https://rebound-ops.org/) · [**Source code**](https://github.com/jobs-universe/rebound-ops) · [**Portfolio & résumé**](https://ankit-parekh.org/) · [**LinkedIn**](https://www.linkedin.com/in/akkiparekh)
+[**🚀 Explore ReboundOps**](https://rebound-ops.org/) · [**Source code**](https://github.com/ops-universe-hq/rebound-ops) · [**Portfolio & résumé**](https://ankit-parekh.org/) · [**LinkedIn**](https://www.linkedin.com/in/akkiparekh)
 
 </div>
 
@@ -26,7 +26,7 @@ I founded **[ReboundOps](https://rebound-ops.org/)**, an open-source career reco
 ### Engineering leadership & impact
 
 - **Led a seven-developer team** and owned architectural decisions across multiple products.
-- **Founder, creator & lead maintainer of [ReboundOps](https://github.com/jobs-universe/rebound-ops):** an MIT-licensed, local-first career recovery and job-search workspace connecting evidence review, job discovery, role evaluation, CV preparation and application tracking.
+- **Founder, creator & lead maintainer of [ReboundOps](https://rebound-ops.org/):** an MIT-licensed, local-first career recovery and job-search workspace connecting evidence review, job discovery, role evaluation, CV preparation and application tracking.
 - **Enterprise frontend modernization:** Angular upgrades, reusable components and contracts, and replacing legacy UI dependencies.
 - **AI systems:** Public architecture demonstrations for copilot SDKs, RAG provenance, tool approval UX, and versioned agent governance.
 - **Proof rather than inflated metrics:** The work below links directly to code, decisions, tests, and deterministic demos; it does not claim unverified production adoption or performance gains.
@@ -42,14 +42,14 @@ I founded **[ReboundOps](https://rebound-ops.org/)**, an open-source career reco
 <a id="reboundops"></a>
 ### 🚀 ReboundOps — Founder, Creator & Lead Maintainer
 
-I founded and built **[ReboundOps](https://github.com/jobs-universe/rebound-ops)** to make career transitions more structured, transparent and manageable. As its **creator and lead maintainer**, I guide the product vision, architecture, engineering and open-source development.
+I founded and built **[ReboundOps](https://rebound-ops.org/)** to make career transitions more structured, transparent and manageable. As its **creator and lead maintainer**, I guide the product vision, architecture, engineering and open-source development.
 
 ReboundOps is an **MIT-licensed, local-first career recovery and job-search workspace** built to help software engineers make better-informed career decisions. Instead of merely generating applications, it connects the steps from understanding your strengths to evaluating opportunities and managing follow-ups.
 
 <p align="center">
   <a href="https://rebound-ops.org/"><img src="https://img.shields.io/badge/Explore-ReboundOps-0F766E?style=for-the-badge" alt="Explore ReboundOps" /></a>
-  <a href="https://github.com/jobs-universe/rebound-ops"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="ReboundOps source code" /></a>
-  <a href="https://rebound-ops.org/screenshots/"><img src="https://img.shields.io/badge/View-Screenshots-2563EB?style=for-the-badge" alt="ReboundOps screenshots" /></a>
+  <a href="https://github.com/ops-universe-hq/rebound-ops"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="ReboundOps source code" /></a>
+  <a href="https://rebound-ops.org/preview/"><img src="https://img.shields.io/badge/View-Screenshots-2563EB?style=for-the-badge" alt="ReboundOps screenshots" /></a>
   <a href="https://rebound-ops.org/docs/"><img src="https://img.shields.io/badge/Read-Docs-475569?style=for-the-badge" alt="ReboundOps documentation" /></a>
 </p>
 
@@ -64,7 +64,7 @@ ReboundOps is an **MIT-licensed, local-first career recovery and job-search work
 
 **Engineering decisions that matter:** Angular recovery interface, integrated Node.js job-search workspace, recovery API, local file/session records, Playwright browser checks, and an explicit separation between *advisory scoring* and human application decisions.
 
-**Try the evidence, not just the pitch:** [Sample job review](https://rebound-ops.org/#sample-job-review) · [Setup instructions](https://github.com/jobs-universe/rebound-ops#quick-start) · [Product walkthrough](https://github.com/jobs-universe/rebound-ops/blob/main/workspace/docs/DEMO-WALKTHROUGH.md) · [Roadmap](https://github.com/jobs-universe/rebound-ops/blob/main/docs/roadmap.md)
+**Try the evidence, not just the pitch:** [Interactive examples](https://rebound-ops.org/#try-title) · [Setup instructions](https://github.com/ops-universe-hq/rebound-ops#install-in-about-a-minute) · [Product walkthrough](https://rebound-ops.org/how-it-works/) · [Roadmap](https://github.com/ops-universe-hq/rebound-ops/blob/main/ROADMAP.md)
 
 <sub>**Release scope:** Local developer preview on Linux/macOS; native Windows remains experimental pending acceptance. AI assistance and some document/browser exports require additional setup. This is not a claim of automated job applications, hiring outcomes or a hosted multi-user production service.</sub>
 
@@ -75,7 +75,7 @@ ReboundOps is an **MIT-licensed, local-first career recovery and job-search work
 
 | Project | What to inspect | Evidence |
 | :--- | :--- | :--- |
-| **[ReboundOps](https://github.com/jobs-universe/rebound-ops)** — *Founder & Lead Maintainer* | Local-first, privacy-respecting career-recovery and job-search workspace: evidence review, job evaluation, CV preparation, tracking and optional AI. | [Website](https://rebound-ops.org/) · [Sample review](https://rebound-ops.org/#sample-job-review) · [Screenshots](https://rebound-ops.org/screenshots/) |
+| **[ReboundOps](https://rebound-ops.org/)** — *Founder & Lead Maintainer* | Local-first, privacy-respecting career-recovery and job-search workspace: evidence review, job evaluation, CV preparation, tracking and optional AI. | [Website](https://rebound-ops.org/) · [Interactive examples](https://rebound-ops.org/#try-title) · [Screenshots](https://rebound-ops.org/preview/) |
 | **[frontend-ai-patterns](https://github.com/learning-train/frontend-ai-patterns)** | Reusable AI frontend patterns for streamed responses, citations, tools, approvals, recovery, and guardrails. | [Explore patterns](https://learning-train.github.io/frontend-ai-patterns/) |
 
 <sub>**Evidence boundary:** Public demos, static handbooks, deterministic mock scenarios, and local prototypes are not claims of production customer deployment. Consult each repository's current CI, docs, and implementation notes before assessing readiness.</sub>
@@ -102,7 +102,7 @@ The critical design decision is **keeping authorization, tool execution, approva
 
 | Engineering principle | Evidence | Scope |
 | --- | --- | --- |
-| Founder-led, local-first product engineering | [ReboundOps source](https://github.com/jobs-universe/rebound-ops) · [setup](https://github.com/jobs-universe/rebound-ops#quick-start) | Integrated career-recovery and job-search workflows; local developer preview |
+| Founder-led, local-first product engineering | [ReboundOps source](https://github.com/ops-universe-hq/rebound-ops) · [setup](https://github.com/ops-universe-hq/rebound-ops#install-in-about-a-minute) | Integrated career-recovery and job-search workflows; local developer preview |
 
 ### More work worth exploring
 
@@ -113,9 +113,9 @@ The critical design decision is **keeping authorization, tool execution, approva
 <a id="review-path"></a>
 ### A quick review path
 
-**30 seconds:** Explore [ReboundOps](https://rebound-ops.org/) and its [sample job review](https://rebound-ops.org/#sample-job-review).
+**30 seconds:** Explore [ReboundOps](https://rebound-ops.org/) and its [interactive examples](https://rebound-ops.org/#try-title).
 
-**3 minutes:** Review [ReboundOps screenshots](https://rebound-ops.org/screenshots/) and its [documented local workflow](https://github.com/jobs-universe/rebound-ops#quick-start).
+**3 minutes:** Review [ReboundOps screenshots](https://rebound-ops.org/preview/) and its [documented local workflow](https://github.com/ops-universe-hq/rebound-ops#install-in-about-a-minute).
 
 **10 minutes:** Inspect the ReboundOps monorepo, local-data boundaries and tests alongside other repository implementation, architecture decisions, automated tests, CI runs, and clearly marked demo-versus-production boundaries.
 
