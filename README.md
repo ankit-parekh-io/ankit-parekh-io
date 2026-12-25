@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ai-architect-banner.svg" alt="Ankit Parekh — Principal Frontend Architect and Enterprise AI Application Architect" width="100%" />
+<img src="assets/ai-architect-banner.svg?v=84ce453" alt="Ankit Parekh — Frontend Architect | Principal Forward Deployed Engineer | AI Application Architect" width="100%" />
 
 
 **Principal Frontend Architect · Enterprise AI Application Architect · Founder & Creator of ReboundOps**
