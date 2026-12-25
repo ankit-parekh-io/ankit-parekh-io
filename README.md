@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankit-parekh-io/ankit-parekh-io/38e0db6d6f57a82e693f5241ee1acf555c41360b/assets/ai-architect-banner.svg" alt="Ankit Parekh — Frontend Architect | Principal Forward Deployed Engineer | AI Application Architect" width="100%" />
+<img src="https://raw.githubusercontent.com/ankit-parekh-io/ankit-parekh-io/3c506fcda4b7461d24f9e6e3664f50913f6fcf9a/assets/ai-architect-banner.svg" alt="Ankit Parekh — Frontend Architect | Principal Forward Deployed Engineer | AI Application Architect" width="100%" />
 
 
 **Principal Frontend Architect · Enterprise AI Application Architect · Founder & Creator of ReboundOps**
