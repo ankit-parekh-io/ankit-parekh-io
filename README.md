@@ -76,6 +76,7 @@ ReboundOps is an **MIT-licensed, local-first career recovery and job-search work
 | Project | What to inspect | Evidence |
 | :--- | :--- | :--- |
 | **[ReboundOps](https://rebound-ops.org/)** — *Founder & Lead Maintainer* | Local-first, privacy-respecting career-recovery and job-search workspace: evidence review, job evaluation, CV preparation, tracking and optional AI. | [Website](https://rebound-ops.org/) · [Interactive examples](https://rebound-ops.org/#try-title) · [Screenshots](https://rebound-ops.org/preview/) |
+| **[Career Ops](https://career-ops.ankit-parekh.dev/)** | Use a desktop setup wizard to connect an AI assistant and manage your job search on macOS or Windows without opening a terminal. | [Quick start](https://career-ops.ankit-parekh.dev/docs/) · [Source](https://github.com/ops-universe-hq/career-ops) |
 | **[Study Ops](https://study-ops.ankit-parekh.dev/)** | Filter coding problems by topic, difficulty and language, then compare worked solutions. | [Website](https://study-ops.ankit-parekh.dev/) · [Source](https://github.com/ops-universe-hq/study-ops) |
 | **[ContributorOps](https://contributor-ops.ankit-parekh.dev/)** | Find open-source issues, plan changes and review the evidence behind a pull request. | [Website](https://contributor-ops.ankit-parekh.dev/) · [Source](https://github.com/ops-universe-hq/contributor-ops) |
 
