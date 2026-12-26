@@ -16,7 +16,7 @@ I founded **[ReboundOps](https://rebound-ops.org/)**, an open-source career reco
 </p>
 
 <p align="center">
-  <a href="https://rebound-ops.org/"><img src="assets/aurora/explore.svg" width="222" alt="🚀 Explore ReboundOps" /></a> <a href="https://github.com/ops-universe-hq/rebound-ops"><img src="assets/aurora/source.svg" width="148" alt="Source code" /></a>
+  <a href="https://rebound-ops.org/"><img src="assets/aurora/explore.svg" width="222" alt="🚀 Explore ReboundOps" /></a>
 </p>
 <p align="center">
   <a href="https://ankit-parekh.org/"><img src="assets/aurora/portfolio.svg" width="222" alt="Portfolio &amp; résumé" /></a><a href="https://www.linkedin.com/in/akkiparekh"><img src="assets/aurora/linkedin.svg" width="148" alt="LinkedIn" /></a>
