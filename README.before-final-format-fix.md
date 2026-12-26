@@ -25,11 +25,9 @@ I build enterprise Angular and TypeScript applications with embedded AI copilots
 | Project | What it demonstrates |
 | --- | --- |
 | [ai-ui-agent-demo](https://github.com/AnkitParekh007/ai-ui-agent-demo) | UI-aware Angular agent demo that reads page context, suggests workflow actions, requests approval, and shows execution state. |
-| [frontend-ai-patterns](https://github.com/AnkitParekh007/frontend-ai-patterns) | Angular and TypeScript pattern library for AI frontend systems: streaming UX, RAG citations, MCP tools, approvals, state machines, retries, and guardrails. |
 
 ## Why Follow Me
 
-- I publish practical Angular AI frontend patterns.
 - I build public demos around copilots, RAG UX, MCP tools, and UI-aware agents.
 - I document reusable architecture patterns for enterprise AI interfaces.
 - I translate AI backend concepts into usable frontend systems.
@@ -67,7 +65,6 @@ I am interested in contributing to:
 ## Public Proof Repos
 
 - [ai-ui-agent-demo](https://github.com/AnkitParekh007/ai-ui-agent-demo)
-- [frontend-ai-patterns](https://github.com/AnkitParekh007/frontend-ai-patterns)
 - [resume](https://github.com/AnkitParekh007/resume)
 
 ## Current Focus
