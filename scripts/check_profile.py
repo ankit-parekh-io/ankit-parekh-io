@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fast, dependency-free structural QA for GitHub profile assets and README."""
 from pathlib import Path
+from html import unescape
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -40,8 +41,12 @@ check(len(images) >= 2, "Expected both banner and architecture images")
 for image in images:
     check(bool(re.search(r'\balt="[^"]+"', image)), f"Missing non-empty image alt: {image[:90]}")
 
-check("[**🚀 Explore ReboundOps**](https://rebound-ops.org/)" in readme, "Missing recruiter first-screen project CTA")
-check("Engineering leadership & impact" in readme, "Missing leadership evidence section")
+for slug in ("fde-nexus", "fde-nexus-arena"):
+    check(f"](https://{slug}.ankit-parekh.dev/)" in readme, f"Missing {slug} site")
+    check(f"](https://github.com/ankit-parekh-io/{slug})" in readme, f"Missing {slug} source")
+
+check(bool(re.search(r'<a href="https://rebound-ops.org/"><img [^>]*alt="🚀 Explore ReboundOps"', readme)), "Missing recruiter first-screen project CTA")
+check("Engineering leadership & impact" in unescape(readme), "Missing leadership evidence section")
 check("Verifiable engineering evidence" in readme, "Missing evidence section")
 check("# Hi, I'm Ankit" not in readme, "Duplicate H1 below the SVG banner")
 
