@@ -76,6 +76,8 @@ ReboundOps is an **MIT-licensed, local-first career recovery and job-search work
 | Project | What to inspect | Evidence |
 | :--- | :--- | :--- |
 | **[ReboundOps](https://rebound-ops.org/)** — *Founder & Lead Maintainer* | Local-first, privacy-respecting career-recovery and job-search workspace: evidence review, job evaluation, CV preparation, tracking and optional AI. | [Website](https://rebound-ops.org/) · [Interactive examples](https://rebound-ops.org/#try-title) · [Screenshots](https://rebound-ops.org/preview/) |
+| **[Study Ops](https://study-ops.ankit-parekh.dev/)** | Filter coding problems by topic, difficulty and language, then compare worked solutions. | [Website](https://study-ops.ankit-parekh.dev/) · [Source](https://github.com/ops-universe-hq/study-ops) |
+| **[ContributorOps](https://contributor-ops.ankit-parekh.dev/)** | Find open-source issues, plan changes and review the evidence behind a pull request. | [Website](https://contributor-ops.ankit-parekh.dev/) · [Source](https://github.com/ops-universe-hq/contributor-ops) |
 | **[frontend-ai-patterns](https://github.com/learning-train/frontend-ai-patterns)** | Reusable AI frontend patterns for streamed responses, citations, tools, approvals, recovery, and guardrails. | [Explore patterns](https://learning-train.github.io/frontend-ai-patterns/) |
 
 <sub>**Evidence boundary:** Public demos, static handbooks, deterministic mock scenarios, and local prototypes are not claims of production customer deployment. Consult each repository's current CI, docs, and implementation notes before assessing readiness.</sub>
