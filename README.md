@@ -107,7 +107,6 @@ The critical design decision is **keeping authorization, tool execution, approva
 
 ### More work worth exploring
 
-- **[Agentic Engineering Playbook](https://github.com/learning-train/Agentic-Engineering-Playbook)** — runnable learning systems spanning model gateways, RAG, tool orchestration, and browser automation.
 - **[shade-shifter](https://github.com/ideas-and-experiments/shade-shifter)** — cross-disciplinary product R&D exploring Flutter, BLE, embedded hardware, and CAD.
 - **[Agents Foundry](https://github.com/Agents-Foundry)** — organization-level work on governed employee agents and the supporting control-plane architecture.
 
